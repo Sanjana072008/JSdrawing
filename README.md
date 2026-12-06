@@ -19,5 +19,16 @@ Use arc() for a circle.
 Display the drawn shape on the canvas.
 PROGRAM
 OUTPUT
+# JavaScript Drawing Application
+
+## Output
+[Click here to view the Drawing Application](https://sanjana072008.github.io/JSdrawing/)
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+
 RESULT
 A JavaScript-based drawing application was successfully developed using HTML5 Canvas. The application enables users to draw Lines, Rectangles, and Circles interactively using mouse events.
